@@ -1,0 +1,9 @@
+# Portfolio report (REPO_STANDARD)
+# Report build artifacts
+report/main.pdf
+report/*.aux
+report/*.log
+report/*.out
+report/*.toc
+report/*.fls
+report/*.fdb_latexmk

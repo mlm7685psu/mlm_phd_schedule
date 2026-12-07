@@ -1,0 +1,19 @@
+{
+  "wbs_id": "Z_legacy",
+  "short_key": "LEG-SCHED",
+  "title": "Legacy Schedule",
+  "focus": false,
+  "purpose": "Legacy scheduler \u2014 absorb into CEO later.",
+  "next_steps": "Catalog only now; migrate schedule tools into 01_catalog/ in a later wave.",
+  "github_url": "https://github.com/mlm7685psu/mlm_phd_schedule",
+  "local_folder": "Z_legacy/mlm_phd_schedule",
+  "main_tex": "main.tex",
+  "build_command": "python build.py",
+  "output_pdf": "MLM_Project_Z_legacy_LEG-SCHED.pdf",
+  "sections": [
+    "sections/01_purpose.tex",
+    "sections/02_status.tex",
+    "sections/03_progress.tex",
+    "sections/04_next.tex"
+  ]
+}

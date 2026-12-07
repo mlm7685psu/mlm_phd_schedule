@@ -1,0 +1,12 @@
+{
+  "standard_version": 1,
+  "wbs_id": "Z_legacy",
+  "short_key": "LEG-SCHED",
+  "local_folder": "Z_legacy/mlm_phd_schedule",
+  "title": "Legacy Schedule",
+  "role": "legacy",
+  "github_url": "https://github.com/mlm7685psu/mlm_phd_schedule",
+  "report_pdf": "report/MLM_Project_Z_legacy_LEG-SCHED.pdf",
+  "report_build": "python report/build.py",
+  "catalog": "mlm_phd_ceo/01_catalog/key_repos.json"
+}
